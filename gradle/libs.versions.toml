@@ -2,7 +2,7 @@
 agp = "9.5.3"
 jvmTarget = "21"
 kotest = "6.2.7"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 ksp = "2.3.14"
 gradleDaemonJvmToolchain = "25"
 android-minSdk = "24"
